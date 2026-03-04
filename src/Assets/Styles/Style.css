@@ -1,0 +1,868 @@
+/* ............... info.css ..............  */
+.personal-info {
+  margin-left: 70px;
+  margin-top: 40px;
+  font-family: 'Ubuntu';
+}
+
+.bars {
+  border: 1px solid grey;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 40px;
+  border-radius: 5px;
+}
+
+.bars input {
+  border: none;
+  outline: 0;
+  flex: 1;
+}
+
+.next-step-btn1 {
+  float: right;
+  margin-top: 50px;
+  width: 100px;
+  height: 40px;
+  border: none;
+  background-color: rgba(16, 58, 150, 0.952);
+  color: white;
+  border-radius: 5px;
+}
+
+.bar p {
+  color: rgba(16, 58, 150, 0.952);
+  font-family: 'Ubuntu';
+  font-weight: bold;
+}
+
+/* Responsive Styles */
+@media (max-width: 1024px) {
+  .personal-info {
+    margin-left: 50px;
+    margin-top: 50px;
+  }
+}
+
+@media (max-width: 768px) {
+  .personal-info {
+    margin-left: 100px;
+    margin-top: 150px;
+  }
+
+  .bars {
+    height: 35px;
+  }
+
+  .bars input {
+    font-size: 14px;
+  }
+
+  .next-step-btn {
+    width: 90px;
+    height: 35px;
+    margin-top: 20px;
+
+  }
+}
+
+@media (max-width: 480px) {
+  .personal-info {
+    margin-left: 10px;
+    margin-top: 40px;
+    margin-right: 10px;
+  }
+
+  .bars {
+    height: 30px;
+  }
+
+  .bars input {
+    font-size: 13px;
+  }
+
+}
+
+@media (width:425px) {
+  .personal-info {
+    margin-top: 150px;
+
+  }
+
+  .next-step-btn {
+    width: 80px;
+    height: 35px;
+    margin: 20px auto 0 auto;
+  }
+
+}
+
+@media (width:375px) {
+  .personal-info {
+    margin-top: 150px;
+  }
+
+}
+
+@media (width:320px) {
+  .personal-info {
+    margin-top: 150px;
+  }
+}
+
+/* ===== RESPONSIVE FIX FOR next-step-btn1 (ADD ONLY) ===== */
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .next-step-btn1 {
+    margin-top: 40px;
+  }
+}
+
+/* Tablet / Small screens */
+@media (max-width: 768px) {
+  .next-step-btn1 {
+    float: none;
+    display: block;
+    margin: 30px auto 0 auto;
+    width: 110px;
+    height: 40px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .next-step-btn1 {
+    width: 100%;
+    height: 44px;
+    margin: 20px 0 0 0;
+    text-align: center;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 360px) {
+  .next-step-btn1 {
+    font-size: 14px;
+    height: 42px;
+  }
+}
+
+
+/* ........... plan.css .........  */
+.Plan-section {
+  margin-left: 70px;
+  margin-top: 40px;
+  font-family: 'Ubuntu';
+}
+
+.icons {
+  display: flex;
+  justify-content: space-between;
+
+}
+
+.icon {
+  border: 2px solid rgb(236, 233, 233);
+  border-radius: 8px;
+  padding: 20px;
+  width: 120px;
+  margin: 20px;
+}
+
+.icon:hover {
+  border-color: rgb(47, 70, 146);
+  background-color: aliceblue;
+  cursor: pointer;
+}
+.toggle{
+  background-color: rgb(243, 243, 243);
+  border-radius: 5px;
+}
+.toggle-switch {
+  width: 46px;
+  height: 22px;
+  background: #103a96;
+  border-radius: 25px;
+  position: relative;
+  cursor: pointer;
+}
+
+.toggle-switch .switch {
+  width: 18px;
+  height: 17px;
+  margin-top: 1.5px;
+  background: white;
+  border-radius: 50%;
+  position: absolute;
+  top: 1px;
+  left: 1px;
+  transition: 0.3s;
+}
+
+.toggle-switch .switch.yearly {
+  left: 26px; 
+}
+
+
+.next-step-btn2 {
+  float: right;
+  margin-top: 40px;
+  width: 100px;
+  height: 40px;
+  border: none;
+  background-color: rgba(16, 58, 150, 0.952);
+  color: white;
+  border-radius: 5px;
+}
+
+.back-btn1 {
+  color: grey;
+  font-family: 'Ubuntu';
+  font-weight: bold;
+  margin-top: 60px;
+  margin-left: 20px;
+  border: none;
+  cursor: pointer;
+  background-color: white;
+}
+
+.back-btn1:hover {
+  color: rgb(47, 70, 146);
+}
+.icon {
+    border: 1px solid rgb(214, 209, 209);
+    padding: 10px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.icon.active {
+    border: 2px solid #103a96;
+    background-color: #e0e6f7;
+}
+
+/* Responsive Styles */
+@media (max-width: 1024px) {
+  .Plan-section {
+    margin-left: 40px;
+    margin-top: 40px;
+  }
+
+  .icon {
+    width: 110px;
+    padding: 18px;
+    margin: 15px;
+  }
+  .next-step-btn2{
+    margin-right: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .Plan-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* vertical center */
+    align-items: center;
+    /* horizontal center */
+    min-height: 100vh;
+    /* full screen height */
+    margin: 180px 115px;
+    /* left and right margin */
+    text-align: center;
+    /* center text */
+  }
+
+  .icons {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .icon {
+    width: 120px;
+    /* slightly bigger for better touch targets */
+    margin: 10px;
+    padding: 12px;
+  }
+
+  .togglebtn {
+
+    gap: 12px;
+    padding: 12px 0;
+  }
+
+  .back-btn1 {
+    width: 100%;
+    height: 30px;
+    margin: 15px auto 0 auto;
+    text-align: center;
+  }
+
+  .next-step-btn2 {
+    width: 100%;
+    margin: 15px auto 0 auto;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .Plan-section {
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-top: 150px;
+    text-align: center;
+  }
+
+  .icons {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .icon {
+    width: 90%;
+    max-width: 200px;
+    /* limit card width */
+    padding: 10px;
+    margin: 10px auto;
+  }
+
+  .togglebtn {
+    flex-direction: column;
+    gap: 8px;
+    padding: 8px 0;
+  }
+
+  .next-step-btn {
+    width: 100%;
+    margin: 10px auto 0 auto;
+    /* center both buttons */
+    text-align: center;
+  }
+
+  .back-btn1 {
+    width: 100%;
+    padding-right: 50px;
+
+  }
+}
+
+@media (width:425px) {
+  .next-step-btn2 {
+    padding-left: 20px;
+  }
+
+  .back-btn1 {
+    padding-left: 70px;
+    margin-left: 0px;
+    height: 40px;
+  }
+
+  .togglebtn {
+    margin-left: 20px;
+    width: 90px;
+  }
+}
+
+@media (width:375px) {
+  .togglebtn {
+    margin-left: 20px;
+    width: 90px;
+  }
+
+  .back-btn1 {
+    padding-left: 70px;
+    margin-left: 0px;
+    height: 40px;
+  }
+
+  .next-step-btn2 {
+    padding-left: 20px;
+  }
+}
+
+@media (width:320px) {
+  .back-btn1 {
+    padding-left: 70px;
+    margin-left: 0px;
+    height: 40px;
+  }
+
+  .togglebtn {
+    margin-left: 20px;
+    width: 90px;
+  }
+
+  .next-step-btn2 {
+    padding-left: 20px;
+  }
+}
+/* ========== ADD-ONS SECTION ========== */
+.add-section {
+  margin: 40px 0px 0px 50px;
+  padding: 0 20px;
+  width: 500px;
+  font-family: 'Ubuntu';
+}
+
+.add-section h1 {
+  font-size: 1.8rem;
+  margin-bottom: 5px;
+}
+
+.add-section p {
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+}
+
+/* ========== SERVICE BOX ========== */
+.service {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid #d0d0d0;
+  border-radius: 5px;
+  padding: 15px 20px;
+  margin-bottom: 15px;
+  transition: all 0.3s ease;
+}
+
+.service.active {
+  border-color: #103a96;
+  background-color: #f0f4ff;
+}
+
+.tick {
+  width: 20px;
+  height: 20px;
+  border: 1px solid #d0d0d0;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 15px;
+}
+
+.tick-active {
+  background-color: #103a96;
+  color: white;
+  border-color: #103a96;
+}
+.tick svg{
+  font-size: 20px;
+}
+
+.text {
+  flex: 1;
+  margin-right: 15px;
+}
+
+.text p:first-child {
+  margin: 0 0 5px 0;
+  font-size: 1rem;
+}
+
+.text p:last-child {
+  margin: 0;
+  font-size: 0.85rem;
+}
+
+.price {
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+/* ========== BUTTONS ========== */
+.back-btn2{
+  border: none;
+  background-color: white;
+  color: grey;
+  font-family: 'Ubuntu';
+  font-weight: bold;
+  margin-top: 20px;
+}
+.back-btn2:hover {
+  color: #103a96;
+}
+.next-step-btn3 {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 10px 5px 0 0;
+  float: right;
+   background-color: #103a96;
+  color: white;
+}
+
+
+/* ========== RESPONSIVE DESIGN ========== */
+
+/* Tablet: 768px and below */
+@media (max-width: 768px) {
+  .add-section{
+    margin-top: 150px;
+  }
+ 
+  .add-section h1 {
+    font-size: 1.6rem;
+  }
+  .add-section p {
+    font-size: 0.9rem;
+  }
+  .back-btn2, .next-step-btn3 {
+    width: 100%;
+    margin: 10px 0 0 0;
+  }
+}
+
+/* Mobile: 480px and below */
+@media (max-width: 480px) {
+
+  .service {
+    display: flex;
+    flex-direction: column;
+    padding: 12px 15px;
+    margin-right: 30px;
+  }
+  .text{
+    margin-right: 0px;
+    text-align: center;
+  }
+  .text p:first-child {
+    font-size: 0.95rem;
+  }
+  .text p:last-child {
+    font-size: 0.8rem;
+  }
+  .price {
+    font-size: 0.85rem;
+  }
+  .back-btn2{
+    padding-right: 30px;
+  }
+  .next-step-btn3{
+    margin-right: 10px;
+  }
+}
+
+/* ................. summary.css ..............  */
+
+.finishing-section {
+  margin-left: 70px;
+  margin-top: 40px;
+  font-family: 'Ubuntu';
+}
+
+/* ================= DETAILS ================= */
+.details {
+  background-color: rgb(252, 249, 249);
+  padding: 0px 15px 0px 15px;
+  margin-top: 30px;
+  width: 100%;
+}
+
+/* ================= ROWS ================= */
+.finishing {
+  display: flex;
+  justify-content: space-between;
+}
+
+.total {
+  display: flex;
+  justify-content: space-between;
+  padding: 0px 15px 0px 15px;
+  width: 510px;
+  margin-top: 10px;
+}
+
+/* ================= BUTTONS ================= */
+.confirm-btn {
+  float: right;
+  margin-top: 20px;
+  width: 100px;
+  height: 40px;
+  border: none;
+  background-color: rgba(16, 47, 150, 0.952);
+  color: white;
+  border-radius: 5px;
+}
+
+.back-btn3 {
+  color: grey;
+  font-family: 'Ubuntu';
+  font-weight: bold;
+  margin-top: 20px;
+  margin-left: 20px;
+  border: none;
+  cursor: pointer;
+}
+
+.back-btn3:hover {
+  color: rgb(47, 70, 146);
+}
+.change:hover{
+  text-decoration: underline;
+}
+
+
+
+/* ================= LARGE DESKTOP ================= */
+@media (min-width: 1400px) {
+  .finishing-section {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+/* ================= LAPTOP ================= */
+@media (max-width: 1024px) {
+  .finishing-section {
+    margin-left: 40px;
+    margin-right: 40px;
+  }
+
+  .total {
+    width: 100%;
+  }
+}
+
+/* ================= TABLET ================= */
+@media (max-width: 768px) {
+  .finishing-section {
+    margin-top: 150px;
+    margin-left: 30px;
+    margin-right: 30px;
+  }
+
+  .finishing,
+  .total {
+    width: 100%;
+  }
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 425px) {
+  .finishing-section {
+    margin-top: 150px;
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+
+  .total {
+    width: 100%;
+  }
+
+  .confirm-btn {
+    float: none;
+    width: 100%;
+  }
+
+  .back-btn3 {
+    display: block;
+    width: 100%;
+    margin-left: 0;
+    text-align: center;
+    height: 40px;
+  }
+}
+
+@media (width:375px) {
+  .finishing-section {
+    margin-top: 150px;
+  }
+
+  .back-btn3 {
+    height: 30px;
+  }
+}
+
+/* ================= EXTRA SMALL ================= */
+@media (max-width: 320px) {
+  .finishing-section {
+    margin-top: 150px;
+    margin-left: 10px;
+    margin-right: 30px;
+  }
+
+  .back-btn3 {
+    height: 40px;
+    margin-left: 10px;
+  }
+
+  .confirm-btn {
+    margin-left: 10px;
+  }
+}
+
+/* .................sidebar.css...............  */
+.sidebar {
+  margin-left: 20px;
+  margin-top: 20px;
+  font-family: 'Ubuntu';
+
+
+}
+
+.sidebar-img {
+  position: relative;
+
+}
+
+.sidebar-img img {
+  height: 500px;
+  margin-bottom: 10px;
+}
+
+.sidebar-text {
+  position: absolute;
+  top: 20px;
+  left: 50px;
+}
+
+.main-text {
+  display: flex;
+  gap: 20px;
+  color: white;
+  
+}
+.text{
+  margin-top: 15px;
+}
+
+.number {
+  border: 1px solid white;
+  border-radius: 50%;
+  padding: 10px;
+  height: 12px;
+  width: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.number.active {
+  background-color: lightblue;
+  color: black;
+}
+
+
+/* MOBILE SIDEBAR FULL WIDTH */
+@media (max-width: 768px) {
+
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    margin: 0 !important;
+    padding: 0;
+    width: 100vw;
+    max-width: 100vw;
+    z-index: 9999;
+  }
+
+  .sidebar-img {
+    width: 100vw;
+
+  }
+
+  .sidebar-img img {
+    width: 100vw;
+    max-width: 100vw;
+    height: 150px;
+    display: block;
+    object-fit: cover;
+  }
+
+  .sidebar-text {
+    top: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 20px;
+  }
+
+  .main-text {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .main-text .text {
+    display: none;
+  }
+}
+
+
+/* ...................thankyou.css...............  */
+.thankyou-section {
+    text-align: center;
+    padding: 10vh 5vw; /* responsive padding */
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.thankyou-section h1 {
+    color: #103a96;
+    font-size: 3rem; /* desktop default */
+    margin-bottom: 1rem;
+}
+
+.thankyou-section p {
+    color: grey;
+    font-size: 1.1rem;
+    line-height: 1.5;
+    margin-top: 1rem;
+}
+
+.thankyou-section button {
+    margin-top: 2rem;
+    padding: 0.8rem 2rem;
+    background: #103a96;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background 0.3s ease;
+}
+
+.thankyou-section button:hover {
+    background: #0d2e7a;
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 768px) {
+  .thankyou-section {
+    margin-top: 150px;
+  }
+    .thankyou-section h1 {
+        font-size: 2.2rem;
+    }
+    .thankyou-section p {
+        font-size: 1rem;
+    }
+    .thankyou-section button {
+        padding: 0.7rem 1.5rem;
+        font-size: 0.95rem;
+    }
+}
+
+/* ===== Small Mobile ===== */
+@media (max-width: 480px) {
+     .thankyou-section{
+      margin-top: 150px;
+     } 
+    .thankyou-section h1 {
+        font-size: 1.8rem;
+    }
+    .thankyou-section p {
+        font-size: 0.95rem;
+    }
+    .thankyou-section button {
+        padding: 0.6rem 1.2rem;
+        font-size: 0.9rem;
+    }
+}
